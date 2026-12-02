@@ -2,7 +2,7 @@
 
 Aplicación de consola que administra el ingreso y la salida de vehículos de un parqueadero, calcula el cobro según el tipo de vehículo y genera un reporte de recaudación.
 
-Proyecto académico de Programación Orientada a Objetos — Tecnológico Universitario Rumiñahui.
+Proyecto académico de Programación Orientada a Objetos 
 
 ## Cómo ejecutarlo
 
